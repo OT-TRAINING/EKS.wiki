@@ -37,6 +37,27 @@ Each permission allows to EC2 instances create the node to communicate with AWS,
 
 - Next, we need to assign all the network configurations and here we go with Default one. Last field is about the security group. We can choose the default security group.
 
+  Image 2
+
+- We can leave all the default settings for the rest of the fields. Click on “Next” and finish the cluster creation.
+
+Image 3
+
+- Once the cluster has the label: “Active” we can go ahead to create the Node Group, which basically is a set of AWS EC2 Instances where the workers and pods will be located.
+
+Image 4
+
+- Creating the Node Group in EKS : To create the new Node group the cluster must have an “Active” status. Click on “Add new Node Group” and then, we’ll use the IAM Role we created for EKSNodePolicy
+
+- After this step, we can configure our EC2 Images in our cluster and some scalability options, we go with the default ones, and finally create our Node Group.
+
+- And once everything is up you can check the total cluster with 3 Control Planes and 2 Worker Nodes in your EC2 profiles.
+
+- And to connect with your K8 cluster, can create one machine keeping as K8 Admin setup with AWS CLI and kubectl to manage your cluster and manage deployemnts.
+
+
+
+
 
 
 
