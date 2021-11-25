@@ -55,11 +55,9 @@ Each permission allows to EC2 instances create the node to communicate with AWS,
 
 ![](https://github.com/OT-TRAINING/EKS/blob/main/images/Screenshot%202021-11-26%20at%201.22.47%20AM.png)
 
-- And once everything is up you can check the total cluster with 3 Control Planes and 2 Worker Nodes in your EC2 profiles.
+- And once everything is up you can check the total cluster.
 
 ![](https://github.com/OT-TRAINING/EKS/blob/main/images/Screenshot%202021-11-26%20at%201.31.35%20AM.png)
-
-![](https://github.com/OT-TRAINING/EKS/blob/main/images/Screenshot%202021-11-26%20at%201.32.04%20AM.png)
 
 - And to connect with your K8 cluster, can create one machine keeping as K8 Admin setup with AWS CLI and kubectl to manage your cluster and manage deployemnts.
 
